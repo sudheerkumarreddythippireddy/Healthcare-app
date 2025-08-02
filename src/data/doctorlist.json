@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. John Smith",
+    "specialization": "Cardiologist",
+    "image": "https://ui-avatars.com/api/?name=John+Smith&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. John Smith is a renowned cardiologist with over 15 years of experience in treating heart conditions and performing cardiac surgeries."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Lisa Ray",
+    "specialization": "Dermatologist",
+    "image": "https://ui-avatars.com/api/?name=Lisa+Ray&background=0D8ABC&color=fff",
+    "available": false,
+    "description": "Dr. Lisa Ray specializes in treating skin disorders, acne, and cosmetic skin care. She is known for her patient-friendly approach."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Arjun Mehta",
+    "specialization": "Neurologist",
+    "image": "https://ui-avatars.com/api/?name=Arjun+Mehta&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Arjun Mehta is an expert in neurological disorders including epilepsy, stroke, and Parkinson’s disease, with over a decade of clinical experience."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Priya Nair",
+    "specialization": "Pediatrician",
+    "image": "https://ui-avatars.com/api/?name=Priya+Nair&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Priya Nair is a dedicated pediatrician caring for children from infancy through adolescence with a focus on preventive care."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Rahul Verma",
+    "specialization": "Orthopedic Surgeon",
+    "image": "https://ui-avatars.com/api/?name=Rahul+Verma&background=0D8ABC&color=fff",
+    "available": false,
+    "description": "Dr. Rahul Verma is skilled in joint replacement and sports injury surgeries, helping patients regain mobility and quality of life."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Anjali Kapoor",
+    "specialization": "Gynecologist",
+    "image": "https://ui-avatars.com/api/?name=Anjali+Kapoor&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Anjali Kapoor offers specialized care in women’s reproductive health, prenatal care, and minimally invasive gynecological procedures."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Sandeep Kumar",
+    "specialization": "ENT Specialist",
+    "image": "https://ui-avatars.com/api/?name=Sandeep+Kumar&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Sandeep Kumar treats disorders related to the ear, nose, and throat, and is highly experienced in endoscopic ENT surgeries."
+  },
+  {
+    "id": 8,
+    "name": "Dr. Meena Joshi",
+    "specialization": "Psychiatrist",
+    "image": "https://ui-avatars.com/api/?name=Meena+Joshi&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Meena Joshi helps patients cope with mental health issues like depression, anxiety, and bipolar disorder through therapy and medication."
+  },
+  {
+    "id": 9,
+    "name": "Dr. Ramesh Reddy",
+    "specialization": "General Physician",
+    "image": "https://ui-avatars.com/api/?name=Ramesh+Reddy&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Ramesh Reddy is a trusted family doctor who provides comprehensive medical care for everyday illnesses and chronic conditions."
+  },
+  {
+    "id": 10,
+    "name": "Dr. Neha Agarwal",
+    "specialization": "Ophthalmologist",
+    "image": "https://ui-avatars.com/api/?name=Neha+Agarwal&background=0D8ABC&color=fff",
+    "available": false,
+    "description": "Dr. Neha Agarwal specializes in eye care, cataract surgery, and treatment of vision disorders with a patient-centric approach."
+  },
+  {
+    "id": 11,
+    "name": "Dr. Vikram Rao",
+    "specialization": "Urologist",
+    "image": "https://ui-avatars.com/api/?name=Vikram+Rao&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Vikram Rao is a leading urologist treating kidney stones, urinary infections, and male reproductive issues with advanced techniques."
+  },
+  {
+    "id": 12,
+    "name": "Dr. Kavita Desai",
+    "specialization": "Endocrinologist",
+    "image": "https://ui-avatars.com/api/?name=Kavita+Desai&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Kavita Desai manages hormone-related disorders like diabetes, thyroid imbalances, and metabolic conditions with personalized care."
+  },
+  {
+    "id": 13,
+    "name": "Dr. Harish Patil",
+    "specialization": "Oncologist",
+    "image": "https://ui-avatars.com/api/?name=Harish+Patil&background=0D8ABC&color=fff",
+    "available": false,
+    "description": "Dr. Harish Patil is a cancer specialist with expertise in chemotherapy and targeted therapy, offering compassionate oncology care."
+  },
+  {
+    "id": 14,
+    "name": "Dr. Shruti Jain",
+    "specialization": "Hematologist",
+    "image": "https://ui-avatars.com/api/?name=Shruti+Jain&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Shruti Jain treats blood disorders such as anemia, clotting issues, and leukemia, focusing on accurate diagnosis and treatment."
+  },
+  {
+    "id": 15,
+    "name": "Dr. Manish Batra",
+    "specialization": "Gastroenterologist",
+    "image": "https://ui-avatars.com/api/?name=Manish+Batra&background=0D8ABC&color=fff",
+    "available": true,
+    "description": "Dr. Manish Batra is experienced in managing digestive system disorders, liver diseases, and performing endoscopic procedures."
+  }
+]
